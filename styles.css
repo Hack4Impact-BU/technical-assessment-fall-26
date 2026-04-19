@@ -1,0 +1,92 @@
+body {
+  background-image: url('images/ferrari.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+nav {
+  background-color: rgba(58,58,58,0.5); /*Gray background ig*/
+  backdrop-filter: blur(10px);
+  padding: 20px 40px;
+  display: flex; /*Displays these contents side by side*/
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 5px solid red;
+
+}
+
+nav h1{
+  color: red;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-family: 'Sekuya', system-ui;
+  display: flex;
+  align-items: center;
+}
+
+nav h1 img{
+  width: 100px;
+  padding: 10px;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;   gap: 40px;
+}
+
+nav ul li{
+  font-family: "Share Tech", sans-serif;
+  cursor: pointer;
+}
+
+nav ul li:hover{
+  color: red;
+  transition: color 0.2s ease;
+}
+
+div h2 {
+  font-family: 'Sekuya', system-ui;
+  font-size: 20px;
+}
+
+.view {
+  padding: 60px 40px;
+}
+
+#home {
+  text-align: center;
+
+}
+
+#home #glass {
+  background-color: rgba(65, 57, 57, 0.5);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 10px;
+  margin: auto;
+  max-width: 720px;
+}
+
+#home h2 {
+  letter-spacing: 6px;
+  font-size: 48px;
+  text-transform: uppercase;
+}
+
+#home .about {
+  font-family: "Share Tech", sans-serif;
+  font-size: larger;
+}
+
+#home .subtitle {
+  font-weight: bold;
+  font-style: oblique;
+  font-family: "Share Tech", sans-serif;
+  letter-spacing: 2px;
+}
+
+body {
+    background-color: black;
+    color: white;
+}

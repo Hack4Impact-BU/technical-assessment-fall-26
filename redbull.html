@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!--Default HTML Settings...-->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Redbull Racing</title>
+        <link rel="stylesheet" type="text/css" href="style.css" /> <!--Links to the CSS code-->
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet"> <!--Got the F1-looking font from here-->
+    </head>
+
+    <body>
+        <header>
+            <h1>Redbull Racing</h1>
+            <img src = "og-image.jpg" alt = "Redbull Logo">
+        </header>
+
+        <main>
+            <p class = "tagline">
+                Your one-stop shop for all of your Redbull data needs!
+            </p>
+        </main>
+
+        <!--Search bar-->
+        <input
+            type = "text"
+            id = "search"
+            placeholder = "What would you like to filter?"
+            >
+        <!--Table-->
+        <table>
+            <thead bgcolor= #00162B>
+                <tr>
+                    <th>First Name</th> <!-- table header-->
+                    <th>Last Name</th>
+                    <th>Number</th> <!-- table header-->
+                    <th>Nationality</th> <!-- table header-->
+
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+        <!--Pagination buttons and page display-->
+        <div id = "pagination">
+            <button id = "first">First</button>
+            <button id = "prev">Previous</button>
+            <span id="pageInfo"></span>
+            <button id = "next">Next</button>
+            <button id = "last">Last</button>
+        </div>
+        <!--Background gradient! Consists of 5 moving containers-->
+        <div class ="container">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    <!--Footer-->
+    <footer>Octopun - 2026</footer> <!-- Added my Github username and year since I didn't want to leave out the footer-->
+
+    </body>
+</html>
+<script src="script.js"></script> <!--Links to the java script code-->

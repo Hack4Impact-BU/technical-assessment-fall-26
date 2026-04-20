@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*for the background gradient- general parameters for each container*/
+.container{
+    /*min-height: 100vh;
+    overflow: hidden;
+    */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -1; /*makes sure it's in the background*/
+
+}
+/*also for the background, does the animation*/
+.container div{
+    position: absolute;
+    border-radius: 3rem;
+    animation: gradient 4s infinite;
+}
+/*Animation*/
+@keyframes gradient{
+    50%{
+        transform: scale(1.3)translate(100px);
+    }
+}
+/*All containers for the background gradient*/
+.container div:nth-child(1){
+        height: 100%;
+        width: 100%;
+        background-color: black; 
+}
+.container div:nth-child(2){
+        height: 80%;
+        width: 70%;
+        background-color: #121F45; 
+        top: -12%;
+        right: -12%;
+        animation-delay: 2s;
+}
+.container div:nth-child(3){
+        height: 50%;
+        width: 75%;
+        background-color: #223971; 
+        bottom: -10%;
+        left: -5%;
+        animation-delay: 1s;
+}
+.container div:nth-child(4){
+        height: 65%;
+        width: 80%;
+        background-color: #CC1E4A; 
+        bottom: -15%;
+        right: -20%;
+        animation-delay: 3s;
+}
+.container div:nth-child(5){
+        height: 70%;
+        width: 65%;
+        background-color: #FFC906; 
+        bottom: 0;
+        right: -50%;
+        animation-delay: 1s;
+}
+.container::after{
+    position: absolute;
+    content: '';
+    height:100%;
+    width: 100%;
+    backdrop-filter: blur(200px);
+}
+/*Header settings, makes sure everything is center aligned and in front of the background*/
+header {
+    /*background: linear-gradient(90deg, #001D46, #CC1E4A, #FFC906);*/
+    position: relative;
+    /*z-index: 10;*/
+    background-color: #00162B; /*Rebull Blue? 001D46*/
+    color: white;
+    text-align: left;
+    padding: 5px 20px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    gap:15px;
+}
+/*Redbull image that's in the header*/
+header img {
+    width: 150px;   
+    height: auto;  
+}
+/*Puts the header in an F1-looking font*/
+header h1{
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+    font-weight:700;
+    margin: 0; 
+}
+/*for the description, makes the background a gradient, also aligns it in the center*/
+.tagline{
+    background: linear-gradient(90deg, #001D46, #CC1E4A, #FFC906);
+    font-size: 1.2 rem;
+    color: #00162B;
+    text-align:center;
+    margin-top:1.75px;
+    margin-bottom:2px;
+    font-family:Arial, Helvetica, sans-serif;
+    font: sans-serif;
+    /*background-color: #CC1E4A;*/
+}
+/*Doesn't show the overflow*/
+body {
+    overflow-x: hidden;
+}
+/*Table settings*/
+table {
+    align-items: center; 
+    margin: 40px auto; /*Align table to center*/
+    text-align: center;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: rgba(0, 0, 0, 0.4); /*Makes table background transparent*/
+    color: white;
+}
+/*Table header/table data settings*/
+th, td {
+    padding: 12px 20px;
+    border-bottom: 1px solid #00162B;
+    border-top: #00162B;
+    border-left:#00162B;
+    border-right:#00162B;
+}
+/*Pagination settings*/
+#pagination{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 0px;
+    margin-bottom:5px;
+
+}
+/*Pagination button, makes them bigger and less square*/
+#pagination button{
+    background-color: #CC1E4A;
+    color: white;
+    border:none;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+/*Darkens the buttons when you hover over them*/
+#pagination button:hover {
+    background-color: #a8183d;
+    transition: 0.2s ease;
+}
+/*This displays the page the user is currently on*/
+#pageInfo {
+    color: white;
+    font-weight: bold;
+}
+/*Search bar settings*/
+#search {
+    display:block;
+    margin:20px auto;
+    padding: 5px, 5px;
+    width: 36%;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+/*Footer*/
+footer {
+    font-family: 'Orbitron', sans-serif;
+    font-weight:700;
+    color:white;
+    font-size:smaller;
+    text-align: center;
+    background-color:#00162B;
+    margin: 1px;
+}

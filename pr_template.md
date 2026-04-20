@@ -17,7 +17,7 @@ Please check off which features you have implemented:
 - [X] Includes a search bar that filters the dataset based on simple text input.
 - [ ] Includes at least one chart or graph (using Chart.js, Recharts, D3, etc.) that visualizes the pulled data.
 - [X] Features an animated background and smooth transitions/animations for UI elements.
-- [ ] Deployed the application using free deployment tools.
+- [X] Deployed the application using free deployment tools.
 
 ## Extra Features (Optional)
 - [ ] Allows the user to change the number of rows displayed at once (e.g., 10, 20, 50).
